@@ -122,7 +122,7 @@ export default function ResultScreen({
 
           </div>
 
-          <div className="mt-7">
+          <div className="mt-8">
 
             <div className="flex justify-between text-sm mb-2">
 
@@ -144,11 +144,26 @@ export default function ResultScreen({
 
           </div>
 
+          <div className="mt-10 rounded-2xl border border-orange-500/40 bg-orange-500/10 p-5">
+
+            <h3 className="text-lg font-bold text-orange-300">
+              🚀 Next Unlock
+            </h3>
+
+            <p className="mt-3 leading-7 text-neutral-300">
+              Your journey has only begun.
+              <br />
+              Continue to discover exclusive rewards, your Future Letter,
+              special badges, and the Hall of Growth.
+            </p>
+
+          </div>
+
           <button
             onClick={onContinue}
-            className="mt-10 w-full rounded-2xl bg-gradient-to-r from-amber-500 via-orange-500 to-red-500 py-4 text-lg font-bold transition hover:scale-[1.02] active:scale-95"
+            className="mt-8 w-full rounded-2xl bg-gradient-to-r from-amber-500 via-orange-500 to-red-500 py-4 text-lg font-bold transition hover:scale-[1.02] active:scale-95"
           >
-            Continue →
+            Continue Your Journey →
           </button>
 
         </div>

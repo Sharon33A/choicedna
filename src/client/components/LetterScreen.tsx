@@ -8,112 +8,131 @@ export default function LetterScreen({ open }: Props) {
   return (
     <div className="fixed inset-0 z-50 overflow-y-auto bg-gradient-to-br from-[#18181b] via-[#262626] to-[#44403c] text-white">
 
-      <div className="max-w-md mx-auto min-h-screen flex items-center px-6 py-10">
+      <div className="max-w-md mx-auto px-6 py-10">
 
-        <div className="w-full rounded-3xl border border-amber-400 bg-neutral-900 shadow-2xl p-8">
+        <div className="rounded-3xl bg-neutral-900 border border-neutral-700 shadow-2xl p-7">
 
-          <div className="text-center text-6xl animate-bounce">
-            💌
+          <div className="text-center text-6xl">
+            🚀
           </div>
 
-          <h1 className="text-3xl font-bold text-center mt-5 text-amber-300">
-            A Letter From Your Future Self
+          <h1 className="text-3xl font-bold text-center mt-5">
+            Journey Unlocked
           </h1>
 
           <p className="text-center text-neutral-400 mt-2">
-            This is just the beginning...
+            Every choice shapes your ChoiceDNA.
           </p>
 
-          <div className="mt-8 rounded-2xl bg-neutral-800 p-6 leading-8 text-neutral-200">
+          {/* Future Letter */}
 
-            <p>Dear Future Me,</p>
+          <div className="mt-8 rounded-2xl border border-amber-500 bg-amber-500/10 p-5">
 
-            <br />
-
-            <p>
-              Today I was asked to make a decision with limited information.
-            </p>
-
-            <br />
-
-            <p>
-              I couldn't save everyone.
-              I simply chose the person I believed needed help the most.
-            </p>
-
-            <br />
-
-            <p>
-              Later I discovered that reality was more complicated than I first imagined.
-            </p>
-
-            <br />
-
-            <p>
-              That reminded me that real life is rarely black and white.
-              Every decision carries uncertainty, responsibility, and compassion.
-            </p>
-
-            <br />
-
-            <p>
-              If I continue choosing with empathy, fairness, and thoughtful reasoning,
-              I won't just improve my score...
-            </p>
-
-            <br />
-
-            <p className="text-amber-300 font-semibold text-lg text-center">
-              "The choices I make today quietly become the person I am tomorrow."
-            </p>
-
-            <br />
-
-            <p>
-              Tomorrow another difficult choice awaits.
-            </p>
-
-            <br />
-
-            <p className="italic text-neutral-400">
-              — Your Future Self
-            </p>
-
-          </div>
-
-          <div className="mt-8 rounded-2xl border border-purple-500 bg-purple-500/10 p-5">
-
-            <h2 className="text-xl font-bold text-purple-300 text-center">
-              🔒 Final Unlock
+            <h2 className="text-xl font-bold text-amber-300">
+              💌 Future Letter
             </h2>
 
-            <p className="mt-4 text-center text-neutral-300 leading-7">
-              Complete all <span className="text-amber-300 font-bold">10 Days</span>
-              <br />
-              to receive your personalized
-              <br />
-              <span className="text-amber-300 font-semibold">
-                ChoiceDNA Personality Report
-              </span>
-              <br />
-              and your complete
-              <br />
-              <span className="text-emerald-300 font-semibold">
-                Future Letter.
-              </span>
+            <p className="mt-4 leading-7 text-neutral-300">
+              Your Future Letter is still being written...
+              <br /><br />
+              Every day you play adds another page to your story.
             </p>
 
-          </div>
+            <div className="mt-5 rounded-xl bg-neutral-800 p-4">
 
-          <div className="mt-8 rounded-2xl bg-gradient-to-r from-amber-500 via-orange-500 to-red-500 p-[2px]">
+              <p className="font-semibold text-amber-300">
+                🔒 Unlock after Day 10
+              </p>
 
-            <div className="rounded-2xl bg-neutral-900 py-4">
-
-              <p className="text-center font-bold text-lg">
-                🌅 See You Tomorrow
+              <p className="mt-2 text-sm text-neutral-300">
+                Receive your personalized Future Letter together with your complete ChoiceDNA Report.
               </p>
 
             </div>
+
+          </div>
+
+          {/* Badge */}
+
+          <div className="mt-6 rounded-2xl border border-emerald-500 bg-emerald-500/10 p-5">
+
+            <h2 className="text-xl font-bold text-emerald-300">
+              🏅 Special Badge Earned
+            </h2>
+
+            <p className="mt-4">
+              <span className="font-bold text-white">
+                Future Builder
+              </span>{" "}
+              unlocked.
+            </p>
+
+            <p className="mt-2 text-neutral-300">
+              Continue your journey to unlock more exclusive badges.
+            </p>
+
+          </div>
+
+          {/* Leaderboard */}
+
+          <div className="mt-6 rounded-2xl border border-violet-500 bg-violet-500/10 p-5">
+
+            <h2 className="text-xl font-bold text-violet-300">
+              🏆 Hall of Growth
+            </h2>
+
+            <p className="mt-2 text-sm text-neutral-300">
+              Top players who completed all 10 days.
+            </p>
+
+            <div className="mt-5 space-y-3">
+
+              <div className="flex justify-between bg-neutral-800 rounded-xl p-3">
+                <span>🥇 Ava</span>
+                <span>100%</span>
+              </div>
+
+              <div className="flex justify-between bg-neutral-800 rounded-xl p-3">
+                <span>🥈 Leo</span>
+                <span>98%</span>
+              </div>
+
+              <div className="flex justify-between bg-neutral-800 rounded-xl p-3">
+                <span>🥉 Maya</span>
+                <span>96%</span>
+              </div>
+
+              <div className="flex justify-between bg-neutral-800 rounded-xl border border-dashed border-emerald-500 p-3">
+
+                <span>
+                  👤 You
+                </span>
+
+                <span className="text-emerald-300">
+                  Day 1 / 10
+                </span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          {/* Daily Hook */}
+
+          <div className="mt-6 rounded-2xl border border-cyan-500 bg-cyan-500/10 p-5">
+
+            <h2 className="text-xl font-bold text-cyan-300">
+              🔥 Come Back Tomorrow
+            </h2>
+
+            <p className="mt-3 leading-7 text-neutral-300">
+              A brand new moral dilemma unlocks every day.
+              <br /><br />
+              Build your streak.
+              Unlock your report.
+              Earn legendary badges.
+            </p>
 
           </div>
 

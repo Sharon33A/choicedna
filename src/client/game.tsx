@@ -9,8 +9,6 @@ import ReasonModal from "./components/ReasonModal";
 import AnalysisScreen from "./components/AnalysisScreen";
 import ResultScreen from "./components/ResultScreen";
 import LetterScreen from "./components/LetterScreen";
-import CommunityScreen from "./components/CommunityScreen";
-import ReturnScreen from "./components/ReturnScreen";
 
 import { onChoice } from "./utils/events";
 
@@ -26,10 +24,6 @@ function App() {
   const [showAnalysis, setShowAnalysis] = useState(false);
   const [showResult, setShowResult] = useState(false);
   const [showLetter, setShowLetter] = useState(false);
-
-  // Keep these only if you want to use them later
-  const [showCommunity, setShowCommunity] = useState(false);
-  const [showReturn, setShowReturn] = useState(false);
 
   useEffect(() => {
     const unsubscribe = onChoice((character) => {
@@ -53,16 +47,6 @@ function App() {
       setShowAnalysis(false);
       setShowResult(true);
     }, 2500);
-  }
-
-  function continueToCommunity() {
-    setShowLetter(false);
-    setShowCommunity(true);
-  }
-
-  function continueToTomorrow() {
-    setShowCommunity(false);
-    setShowReturn(true);
   }
 
   if (!started) {
@@ -92,17 +76,6 @@ function App() {
       />
 
       <LetterScreen open={showLetter} />
-
-      {/* Uncomment later if you want this flow again
-
-      <CommunityScreen
-        open={showCommunity}
-        onContinue={continueToTomorrow}
-      />
-
-      <ReturnScreen open={showReturn} />
-
-      */}
     </>
   );
 }
